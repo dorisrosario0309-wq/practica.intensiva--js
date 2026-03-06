@@ -8,3 +8,20 @@ function multiples0f30r5(n){
     }
 }
 console.log(multiples0f30r5(10));
+
+//problema 2
+function fiboEvenSum(n){
+    let a = 1;
+    let b = 2;
+    let suma = 0;
+    while (a <= n) {
+        if (a % 2 === 0) {
+            suma += a;
+        }
+        let siguiente = a + b; 
+        a = b;
+        b = siguiente;
+    }
+    return suma;
+}
+console.log(fiboEvenSum(4000000));
